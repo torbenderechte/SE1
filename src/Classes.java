@@ -1,3 +1,4 @@
+
 //= Import conventions
 
 // import java.lang. classes don't have to be imported
@@ -11,6 +12,7 @@
 //; import java.util.*;
 // imports all util classes
 //! should not be used for readability
+
 
 void main() {
 
@@ -33,4 +35,11 @@ void main() {
     //; square = null;
     //! removes the object reference from square
 
+    //= Syntax for using implemented methodes
+    IO.println(instanceName.GetWidth());
+    IO.println(instanceName.GetHeight());
+
+    instanceName.ScaleChange(0.5f); // No need for print since there is no output
+
+    IO.println(instanceName.GetArea());
 }
