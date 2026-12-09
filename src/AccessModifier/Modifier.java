@@ -46,3 +46,6 @@ void main() {
 //= private
 // Usable in the same class
 
+//= static
+// turn an instance method to a class method
+
