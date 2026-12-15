@@ -1,4 +1,4 @@
-package staticClasses;
+package StaticClassesAndMethods;
 
 public class Helper {
 
