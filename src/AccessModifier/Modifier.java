@@ -48,4 +48,5 @@ void main() {
 
 //= static
 // turn an instance method to a class method
+// is the same for every instance in this class/opporates in class scope
 

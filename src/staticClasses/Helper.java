@@ -2,6 +2,16 @@ package staticClasses;
 
 public class Helper {
 
+    //= Static-block of a class (class constructor)
+
+    static private int count;
+    // works as a kind of class constructor
+    // is activated before the first instance of a class is constructed
+    static {
+        count = 0;
+    }
+
+
     //= static variables
 
     // Is always accessible without need for an object
