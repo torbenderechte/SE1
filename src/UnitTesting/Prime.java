@@ -25,18 +25,14 @@ public class Prime {
 
     static boolean isPrime(int candidate) {
 
-        //= 1 is not a prime number
         if (candidate == 1) {
             return false;
         } else {
-            //= try every divisor from 2 up to candidate - 1
             for (int i = 2; i < candidate; i++) {
-                //! if a divisor is found the number is not prime
                 if (candidate % i == 0) {
                     return false;
                 }
             }
-            //= no divisor found -> candidate is prime
             return true;
         }
     }
